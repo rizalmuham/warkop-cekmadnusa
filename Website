@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warkop Cek Mad Nusa</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; text-align: center; background-color: #f4f4f4; }
+        header { background: #332211; color: white; padding: 2rem; }
+        .hero { background: url('kopi-bg.jpg'); padding: 50px; color: #fff; }
+        .menu-section { padding: 20px; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+        .card { background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); width: 250px; }
+        .btn { background: #e67e22; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; }
+        footer { background: #222; color: white; padding: 10px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>WARKOP CEK MAD NUSA</h1>
+</header>
+
+<section class="hero" style="background-color: #4b3621;">
+    <h2>Nikmati Kopi Autentik & Suasana Nyaman</h2>
+    <p>Dilengkapi WiFi Cepat & Tersedia di GrabFood</p>
+    <br>
+    <a href="#" class="btn">Pesan Sekarang</a>
+</section>
+
+<section class="menu-section">
+    <div class="card">
+        <h3>Kopi Susu</h3>
+        <p>Racikan kopi pilihan dengan susu kental manis yang pas.</p>
+    </div>
+    <div class="card">
+        <h3>Mie Aceh</h3>
+        <p>Kaya rempah, tersedia goreng atau kuah.</p>
+    </div>
+    <div class="card">
+        <h3>Teh Tarik</h3>
+        <p>Segar, manis, dan berbusa sempurna.</p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Warkop Cek Mad Nusa. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
